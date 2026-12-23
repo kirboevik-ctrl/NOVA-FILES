@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nova-files
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    disk:
+      name: nova-files-data
+      mountPath: /var/data
+      sizeGB: 10
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: MAX_UPLOAD_MB
+        value: "500"

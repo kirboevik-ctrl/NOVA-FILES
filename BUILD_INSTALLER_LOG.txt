@@ -1,0 +1,998 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261224001820
+Имя пользователя: HOME-PC\Sdd 1 TB M2
+Запуск от имени пользователя: HOME-PC\Sdd 1 TB M2
+Имя конфигурации: 
+Компьютер: HOME-PC (Microsoft Windows NT 10.0.26100.0)
+Ведущее приложение: powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -NoExit -File C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\BUILD_INSTALLER.ps1
+ИД процесса: 17636
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== NOVA PC Monitor installer build ===
+Project folder: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor
+8.0.428 [C:\Program Files\dotnet\sdk]
+
+[1/2] Publishing the application for Windows x64...
+  Определение проектов для восстановления...
+  Восстановлен C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\PcMonitor.csproj (за 403 мс).
+  PcMonitor -> C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\NOVA PC Monitor.dll
+  PcMonitor -> C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\
+
+[2/2] Compiling the single-file Windows installer...
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.3
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Program Files (x86)\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Parsing [Setup] section, line 23
+Parsing [Setup] section, line 24
+Parsing [Setup] section, line 25
+Parsing [Setup] section, line 26
+Parsing [Setup] section, line 27
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 30
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 30
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Icons] section, line 36
+Parsing [Icons] section, line 37
+Parsing [Run] section, line 40
+Parsing [Files] section, line 33
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Accessibility.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\BlackSharp.Core.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\clretwrc.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\clrgc.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\clrjit.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\coreclr.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\createdump.exe
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\D3DCompiler_47_cor3.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\DirectWriteForwarder
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\DiskInfoToolkit.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\HidSharp.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\hostfxr.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\hostpolicy.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\libMonoPosixHelper.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\LibreHardwareMonitor
+Lib.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.CSharp.dll
+
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.DiaSymRead
+er.Native.amd64.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.VisualBasi
+c.Core.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.VisualBasi
+c.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.VisualBasi
+c.Forms.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Win32.Prim
+itives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Win32.Regi
+stry.AccessControl.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Win32.Regi
+stry.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Microsoft.Win32.Syst
+emEvents.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\Mono.Posix.NETStanda
+rd.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\MonoPosixHelper.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\mscordaccore.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\mscordaccore_amd64_a
+md64_8.0.3426.52217.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\mscordbi.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\mscorlib.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\mscorrc.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\msquic.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\netstandard.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\NOVA PC Monitor.deps
+.json
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\NOVA PC Monitor.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\NOVA PC Monitor.exe
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\NOVA PC Monitor.pdb
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\NOVA PC Monitor.runt
+imeconfig.json
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PenImc_cor3.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationCore.dll
+
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k-SystemCore.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k-SystemData.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k-SystemDrawing.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k-SystemXml.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k-SystemXmlLinq.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.Aero.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.Aero2.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.AeroLite.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.Classic.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.Luna.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationFramewor
+k.Royale.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationNative_c
+or3.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\PresentationUI.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\RAMSPDToolkit-NDD.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ReachFramework.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.AppContext.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Buffers.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.CodeDom.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Collections.C
+oncurrent.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Collections.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Collections.I
+mmutable.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Collections.N
+onGeneric.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Collections.S
+pecialized.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ComponentMode
+l.Annotations.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ComponentMode
+l.DataAnnotations.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ComponentMode
+l.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ComponentMode
+l.EventBasedAsync.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ComponentMode
+l.Primitives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ComponentMode
+l.TypeConverter.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Configuration
+.ConfigurationManager.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Configuration
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Console.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Core.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Data.Common.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Data.DataSetE
+xtensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Data.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Design.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.C
+ontracts.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.D
+ebug.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.D
+iagnosticSource.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.E
+ventLog.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.E
+ventLog.Messages.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.F
+ileVersionInfo.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.P
+erformanceCounter.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.P
+rocess.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.S
+tackTrace.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.T
+extWriterTraceListener.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.T
+ools.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.T
+raceSource.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Diagnostics.T
+racing.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.DirectoryServ
+ices.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Drawing.Commo
+n.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Drawing.Desig
+n.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Drawing.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Drawing.Primi
+tives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Dynamic.Runti
+me.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Formats.Asn1.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Formats.Tar.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Globalization
+.Calendars.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Globalization
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Globalization
+.Extensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Compressio
+n.Brotli.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Compressio
+n.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Compressio
+n.FileSystem.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Compressio
+n.Native.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Compressio
+n.ZipFile.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.FileSystem
+.AccessControl.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.FileSystem
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.FileSystem
+.DriveInfo.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.FileSystem
+.Primitives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.FileSystem
+.Watcher.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.IsolatedSt
+orage.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.MemoryMapp
+edFiles.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Packaging.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Pipes.Acce
+ssControl.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Pipes.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.Ports.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.IO.UnmanagedM
+emoryStream.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Linq.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Linq.Expressi
+ons.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Linq.Parallel
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Linq.Queryabl
+e.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Management.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Memory.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Http.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Http.Json
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.HttpListe
+ner.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Mail.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.NameResol
+ution.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.NetworkIn
+formation.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Ping.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Primitive
+s.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Quic.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Requests.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Security.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.ServicePo
+int.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.Sockets.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.WebClient
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.WebHeader
+Collection.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.WebProxy.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.WebSocket
+s.Client.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Net.WebSocket
+s.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Numerics.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Numerics.Vect
+ors.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ObjectModel.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Printing.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Private.CoreL
+ib.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Private.DataC
+ontractSerialization.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Private.Uri.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Private.Xml.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Private.Xml.L
+inq.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Di
+spatchProxy.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Em
+it.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Em
+it.ILGeneration.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Em
+it.Lightweight.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Ex
+tensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Me
+tadata.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Pr
+imitives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Reflection.Ty
+peExtensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Resources.Ext
+ensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Resources.Rea
+der.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Resources.Res
+ourceManager.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Resources.Wri
+ter.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Compi
+lerServices.Unsafe.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Compi
+lerServices.VisualC.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Exten
+sions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Handl
+es.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Inter
+opServices.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Inter
+opServices.JavaScript.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Inter
+opServices.RuntimeInformation.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Intri
+nsics.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Loade
+r.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Numer
+ics.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Seria
+lization.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Seria
+lization.Formatters.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Seria
+lization.Json.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Seria
+lization.Primitives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Runtime.Seria
+lization.Xml.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Acce
+ssControl.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Clai
+ms.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Algorithms.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Cng.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Csp.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Encoding.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.OpenSsl.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Pkcs.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Primitives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.ProtectedData.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.X509Certificates.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Cryp
+tography.Xml.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Perm
+issions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Prin
+cipal.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Prin
+cipal.Windows.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Security.Secu
+reString.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ServiceModel.
+Web.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ServiceProces
+s.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Text.Encoding
+.CodePages.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Text.Encoding
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Text.Encoding
+.Extensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Text.Encoding
+s.Web.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Text.Json.dll
+
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Text.RegularE
+xpressions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Acc
+essControl.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Cha
+nnels.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.dll
+
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Ove
+rlapped.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Tas
+ks.Dataflow.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Tas
+ks.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Tas
+ks.Extensions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Tas
+ks.Parallel.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Thr
+ead.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Thr
+eadPool.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Threading.Tim
+er.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Transactions.
+dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Transactions.
+Local.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.ValueTuple.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Web.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Web.HttpUtili
+ty.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Contr
+ols.Ribbon.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Exten
+sions.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Forms
+.Design.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Forms
+.Design.Editors.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Forms
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Forms
+.Primitives.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Input
+.Manipulations.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Windows.Prese
+ntation.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xaml.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.Linq.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.ReaderWri
+ter.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.Serializa
+tion.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.XDocument
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.XmlDocume
+nt.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.XmlSerial
+izer.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.XPath.dll
+
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\System.Xml.XPath.XDo
+cument.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\UIAutomationClient.d
+ll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\UIAutomationClientSi
+deProviders.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\UIAutomationProvider
+.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\UIAutomationTypes.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\vcruntime140_cor3.dl
+l
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\WindowsBase.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\WindowsFormsIntegrat
+ion.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\wpfgfx_cor3.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\cs\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\de\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\es\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\fr\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\it\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ja\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ko\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pl\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\Microsoft.Visu
+alBasic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\PresentationCo
+re.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\PresentationFr
+amework.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\PresentationUI
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\ReachFramework
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\System.Windows
+.Controls.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\System.Windows
+.Forms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\System.Windows
+.Forms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\System.Windows
+.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\System.Windows
+.Input.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\System.Xaml.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\UIAutomationCl
+ient.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\UIAutomationCl
+ientSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\UIAutomationPr
+ovider.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\UIAutomationTy
+pes.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\WindowsBase.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\pt-BR\WindowsFormsIn
+tegration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\ru\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\Microsoft.VisualB
+asic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\PresentationCore.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\PresentationFrame
+work.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\PresentationUI.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\ReachFramework.re
+sources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\System.Windows.Co
+ntrols.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\System.Windows.Fo
+rms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\System.Windows.Fo
+rms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\System.Windows.Fo
+rms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\System.Windows.In
+put.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\System.Xaml.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\UIAutomationClien
+t.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\UIAutomationClien
+tSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\UIAutomationProvi
+der.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\UIAutomationTypes
+.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\WindowsBase.resou
+rces.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\tr\WindowsFormsInteg
+ration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\Microsoft.Vi
+sualBasic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\Presentation
+Core.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\Presentation
+Framework.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\Presentation
+UI.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\ReachFramewo
+rk.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\System.Windo
+ws.Controls.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\System.Windo
+ws.Forms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\System.Windo
+ws.Forms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\System.Windo
+ws.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\System.Windo
+ws.Input.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\System.Xaml.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\UIAutomation
+Client.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\UIAutomation
+ClientSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\UIAutomation
+Provider.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\UIAutomation
+Types.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\WindowsBase.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hans\WindowsForms
+Integration.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\Microsoft.Vi
+sualBasic.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\Presentation
+Core.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\Presentation
+Framework.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\Presentation
+UI.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\ReachFramewo
+rk.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\System.Windo
+ws.Controls.Ribbon.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\System.Windo
+ws.Forms.Design.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\System.Windo
+ws.Forms.Primitives.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\System.Windo
+ws.Forms.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\System.Windo
+ws.Input.Manipulations.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\System.Xaml.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\UIAutomation
+Client.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\UIAutomation
+ClientSideProviders.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\UIAutomation
+Provider.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\UIAutomation
+Types.resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\WindowsBase.
+resources.dll
+   Compressing: C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\bin\Release\net8.0-windows\win-x64\publish\zh-Hant\WindowsForms
+Integration.resources.dll
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+Warning: Architecture identifier "x64" is deprecated. Substituting "x64os", but note that "x64compatible" is preferred i
+n most cases. See the "Architecture Identifiers" topic in help file for more information.
+
+Successful compile (33,594 sec). Resulting Setup program filename is:
+C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\NOVA_PC_Monitor_Setup.exe
+
+SUCCESS! Installer created:
+C:\NOVA_BUILD\PC_Monitor_Win11\PcMonitor\NOVA_PC_Monitor_Setup.exe
+Copy this one EXE to another Windows 11 PC to install the application.
+
+Press Enter to close this window.
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261224001923
+**********************
