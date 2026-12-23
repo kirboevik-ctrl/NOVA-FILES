@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d4f9e">
+  <title>NOVA FILES — обмен архивами</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span>NOVA <b>FILES</b></span></a>
+    <a class="top-link" href="#reviews">Отзывы</a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> ПРОСТОЙ ОБМЕН ФАЙЛАМИ</div>
+      <h1>Твои файлы.<br><span>В одном месте.</span></h1>
+      <p>Загружай ZIP-архивы, делись ссылками и скачивай нужное в любое время.</p>
+    </section>
+
+    <section class="upload-card">
+      <div class="upload-icon">↑</div>
+      <div class="upload-copy">
+        <h2>Загрузить архив</h2>
+        <p>Выбери ZIP-файл на своём устройстве</p>
+      </div>
+      <input id="fileInput" type="file" accept=".zip,application/zip" hidden>
+      <button class="primary-btn" id="chooseBtn">Выбрать ZIP-файл</button>
+      <div class="upload-progress" id="uploadStatus" aria-live="polite"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><div class="eyebrow blue">БИБЛИОТЕКА</div><h2>Загруженные архивы</h2></div>
+        <span class="count" id="fileCount">0 файлов</span>
+      </div>
+      <div class="file-list" id="fileList">
+        <div class="empty"><div class="empty-icon">▤</div><b>Пока здесь пусто</b><span>Загрузи первый ZIP-архив — он появится здесь.</span></div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="section-heading">
+        <div><div class="eyebrow blue">ОБРАТНАЯ СВЯЗЬ</div><h2>Отзывы о NOVA FILES</h2></div>
+      </div>
+      <div class="review-layout">
+        <form class="review-form" id="reviewForm">
+          <h3>Оставить отзыв</h3>
+          <label>Твоё имя<input id="reviewName" maxlength="40" placeholder="Например, Алексей"></label>
+          <label>Оценка
+            <select id="reviewRating">
+              <option value="5">★★★★★ — Отлично</option>
+              <option value="4">★★★★☆ — Хорошо</option>
+              <option value="3">★★★☆☆ — Нормально</option>
+              <option value="2">★★☆☆☆ — Есть проблемы</option>
+              <option value="1">★☆☆☆☆ — Плохо</option>
+            </select>
+          </label>
+          <label>Твой отзыв<textarea id="reviewText" maxlength="1000" rows="4" placeholder="Поделись впечатлениями..." required></textarea></label>
+          <button class="primary-btn full" type="submit">Опубликовать отзыв</button>
+          <div class="form-status" id="reviewStatus" aria-live="polite"></div>
+        </form>
+        <div class="review-list" id="reviewList"><div class="empty small">Загрузка отзывов…</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span class="brand-mark mini">N</span> NOVA FILES <span>Простой обмен архивами</span></footer>
+
+  <dialog id="adminDialog">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть">×</button></form>
+    <h3>Удаление архива</h3>
+    <p>Для удаления требуется пароль владельца сайта.</p>
+    <input id="adminPassword" type="password" placeholder="Пароль администратора" autocomplete="current-password">
+    <div class="dialog-actions"><button class="secondary-btn" id="cancelDelete">Отмена</button><button class="danger-btn" id="confirmDelete">Удалить архив</button></div>
+    <div class="form-status" id="deleteStatus"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
